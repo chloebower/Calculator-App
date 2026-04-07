@@ -1,0 +1,48 @@
+* {
+    box-sizing: border-box;
+    margin: auto;
+    padding: 10px;
+}
+
+.calculator {
+    min-width: 20vh;
+    max-width: 38vh;
+    height: 60vh;
+    background-color: #A2D2FF;
+    padding-top: 3vh;
+    border-radius: 50px;
+}
+
+#display {
+    width: 80%;
+    height: 15%;
+    background-color: #BDE0FE;
+    margin: auto;
+    display: flex;
+    color: #7C4A99;
+    border: none;
+    border-radius: 20px;
+    font-size: 32px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.buttons {
+    display: inline-table;
+}
+
+#numBtn {
+    border: none;
+    width: 6vh;
+    height: 6vh;
+    background-color: #FFC8DD;
+    margin: 1vh;
+    border-radius: 25px;
+    color: #7C4A99;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.operator {
+    background-color: #FFAFCC;
+}
