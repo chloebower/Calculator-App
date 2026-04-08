@@ -5,30 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculator</title>
     <link rel="stylesheet" href="style.css">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class = "calculator">
         <input id = "display" readonly></input>
         <div class = "buttons">
-            <button class="numBtn operator" onclick="clearDisplay()">CE</button> <br>
+            <button class="numBtn operator span-4" onclick="clearDisplay()">CE</button>
 
             <button class="numBtn" onclick="appendToDisplay('7')">7</button>
             <button class="numBtn" onclick="appendToDisplay('8')">8</button>
             <button class="numBtn" onclick="appendToDisplay('9')">9</button>
-            <button class="numBtn operator" onclick="appendToDisplay('/')">/</button> <br>
+            <button class="numBtn operator" onclick="appendToDisplay('/')">/</button>
 
             <button class="numBtn" onclick="appendToDisplay('4')">4</button>
             <button class="numBtn" onclick="appendToDisplay('5')">5</button>
             <button class="numBtn" onclick="appendToDisplay('6')">6</button>
-            <button class="numBtn operator" onclick="appendToDisplay('*')">*</button> <br>
-
+            <button class="numBtn operator" onclick="appendToDisplay('*')">*</button>
             <button class="numBtn" onclick="appendToDisplay('1')">1</button>
             <button class="numBtn" onclick="appendToDisplay('2')">2</button>
             <button class="numBtn" onclick="appendToDisplay('3')">3</button>
-            <button class="numBtn operator" onclick="appendToDisplay('-')">-</button> <br>
+            <button class="numBtn operator" onclick="appendToDisplay('-')">-</button>
 
-            <button class="numBtn" onclick="appendToDisplay('0')">0</button>
+            <button class="numBtn span-2" onclick="appendToDisplay('0')">0</button>
             <button class="numBtn operator" onclick="appendToDisplay('.')">.</button>
             <button class="numBtn operator" onclick="calculate()">=</button>
             <button class="numBtn operator" onclick="appendToDisplay('+')">+</button>           
