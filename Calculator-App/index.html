@@ -11,27 +11,27 @@
     <div class = "calculator">
         <input id = "display" readonly></input>
         <div class = "buttons">
-            <button id="numBtn" onclick="clearDisplay()">CE</button> <br>
+            <button class="numBtn operator" onclick="clearDisplay()">CE</button> <br>
 
-            <button id="numBtn" onclick="appendToDisplay('7')">7</button>
-            <button id="numBtn" onclick="appendToDisplay('8')">8</button>
-            <button id="numBtn" onclick="appendToDisplay('9')">9</button>
-            <button id="numBtn" class="operator" onclick="appendToDisplay('/')">/</button> <br>
+            <button class="numBtn" onclick="appendToDisplay('7')">7</button>
+            <button class="numBtn" onclick="appendToDisplay('8')">8</button>
+            <button class="numBtn" onclick="appendToDisplay('9')">9</button>
+            <button class="numBtn operator" onclick="appendToDisplay('/')">/</button> <br>
 
-            <button id="numBtn" onclick="appendToDisplay('4')">4</button>
-            <button id="numBtn" onclick="appendToDisplay('5')">5</button>
-            <button id="numBtn" onclick="appendToDisplay('6')">6</button>
-            <button id="numBtn" class="operator" onclick="appendToDisplay('*')">*</button> <br>
+            <button class="numBtn" onclick="appendToDisplay('4')">4</button>
+            <button class="numBtn" onclick="appendToDisplay('5')">5</button>
+            <button class="numBtn" onclick="appendToDisplay('6')">6</button>
+            <button class="numBtn operator" onclick="appendToDisplay('*')">*</button> <br>
 
-            <button id="numBtn" onclick="appendToDisplay('1')">1</button>
-            <button id="numBtn" onclick="appendToDisplay('2')">2</button>
-            <button id="numBtn" onclick="appendToDisplay('3')">3</button>
-            <button id="numBtn" class="operator" onclick="appendToDisplay('-')">-</button> <br>
+            <button class="numBtn" onclick="appendToDisplay('1')">1</button>
+            <button class="numBtn" onclick="appendToDisplay('2')">2</button>
+            <button class="numBtn" onclick="appendToDisplay('3')">3</button>
+            <button class="numBtn operator" onclick="appendToDisplay('-')">-</button> <br>
 
-            <button id="numBtn" onclick="appendToDisplay('0')">0</button>
-            <button id="numBtn" class="operator" onclick="appendToDisplay('.')">.</button>
-            <button id="numBtn" class="operator" onclick="calculate()">=</button>
-            <button id="numBtn" class="operator" onclick="appendToDisplay('+')">+</button>           
+            <button class="numBtn" onclick="appendToDisplay('0')">0</button>
+            <button class="numBtn operator" onclick="appendToDisplay('.')">.</button>
+            <button class="numBtn operator" onclick="calculate()">=</button>
+            <button class="numBtn operator" onclick="appendToDisplay('+')">+</button>           
         </div>
     </div>
     <script src="script.js"></script>
